@@ -1,0 +1,17 @@
+{
+  "name": "Kasasiro Connect",
+  "short_name": "Kasasiro",
+  "description": "Sort it. Send it. Earn from it. Kampala household waste pickup, collectors, and recyclers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAF5",
+  "theme_color": "#1B7F3B",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

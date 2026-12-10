@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kasasiro Connect — Redirecting...</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var base = '/Kasasiro-Connect-/';
+        var suffix = path.indexOf(base) === 0 ? path.slice(base.length) : path.replace(/^\/+/, '');
+        var cleanSuffix = suffix.replace(/\/+$/, '');
+        var search = window.location.search || '';
+        var hash = cleanSuffix ? '#/' + cleanSuffix : (window.location.hash || '');
+        var target = (path.indexOf(base) === 0 ? base : '/') + search + hash;
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to Kasasiro Connect...</p>
+  </body>
+</html>

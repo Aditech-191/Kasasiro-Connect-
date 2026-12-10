@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F8FAF5"/>
+  <rect width="1200" height="24" fill="#1B7F3B"/>
+  <rect x="300" width="220" height="24" fill="#FFC72C"/>
+  <rect x="720" width="160" height="24" fill="#D9622B"/>
+  <rect x="72" y="96" width="1056" height="438" rx="32" fill="#1B7F3B"/>
+  <circle cx="212" cy="242" r="70" fill="#FFC72C"/>
+  <path d="M212 192c-26 0-46 20-46 46 0 34 46 68 46 68s46-34 46-68c0-26-20-46-46-46zm0 64a18 18 0 1 1 0-36 18 18 0 0 1 0 36z" fill="#1B7F3B"/>
+  <text x="316" y="226" fill="#FFC72C" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="700">KAMPALA, UGANDA</text>
+  <text x="316" y="294" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="64" font-weight="800">Kasasiro Connect</text>
+  <text x="316" y="362" fill="#EAF6EE" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="600">Sort it. Send it. Earn from it.</text>
+  <text x="142" y="454" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="24">Household Pickups · Boda Collectors · Verified UGX Recyclers · Learn &amp; Rewards</text>
+</svg>
