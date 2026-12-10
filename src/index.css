@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-kc-green: #1B7F3B;
+  --color-kc-green-hover: #15662F;
+  --color-kc-yellow: #FFC72C;
+  --color-kc-yellow-hover: #F0B619;
+  --color-kc-charcoal: #1F2937;
+  --color-kc-canvas: #F8FAF5;
+  --color-kc-terracotta: #D9622B;
+
+  --font-display: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-kc-canvas);
+    color: var(--color-kc-charcoal);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.dark {
+    background-color: #0b120e;
+    color: #f1f5f2;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #FFC72C;
+    outline-offset: 2px;
+  }
+}
+
+/* Tasteful Ankole-inspired geometric accent band */
+.ankole-border-top {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #1B7F3B 0px,
+    #1B7F3B 8px,
+    #FFC72C 8px,
+    #FFC72C 14px,
+    #D9622B 14px,
+    #D9622B 18px,
+    #F8FAF5 18px,
+    #F8FAF5 22px
+  );
+}
+
+html.dark .ankole-border-top {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #1B7F3B 0px,
+    #1B7F3B 8px,
+    #FFC72C 8px,
+    #FFC72C 14px,
+    #D9622B 14px,
+    #D9622B 18px,
+    #0f172a 18px,
+    #0f172a 22px
+  );
+}
+
+/* Lightweight CSS confetti burst for quiz completion */
+@keyframes kc-confetti-pop {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px) scale(1.15);
+  }
+}
+
+.kc-confetti-burst {
+  animation: kc-confetti-pop 900ms ease-out forwards;
+}
+
+/* Leaflet map container integration */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background-color: #eef2ec;
+  z-index: 1;
+}
+
+html.dark .leaflet-container {
+  background-color: #162019;
+}
+
+.taka-pin-marker {
+  background: transparent;
+  border: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

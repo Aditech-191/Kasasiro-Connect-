@@ -1,0 +1,6 @@
+{
+  "name": "Kasasiro Connect",
+  "description": "Sort it. Send it. Earn from it. Kampala community waste collection, sorting guide, and recycling marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
