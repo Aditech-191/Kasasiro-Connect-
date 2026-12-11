@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Kasasiro-Connect-/',
+    base: '/',
     plugins: [
       react(),
       tailwindcss(),
